@@ -1,0 +1,19 @@
+name = "capillary_lp_curvature"
+version = "0.1.0"
+defaultTargets = ["CapillaryCurvature"]
+platformIndependent = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "capillary_lp"
+git = "https://github.com/mohammadivaki/capillary-lp-christoffel-minkowski.git"
+rev = "f17797926fac88e2a7700a87b50fe28fe850b48a"
+
+[[lean_lib]]
+name = "CapillaryCurvature"
+allowNonModules = true
