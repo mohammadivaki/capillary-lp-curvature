@@ -19,11 +19,7 @@ The numbering follows the seven-page published article. The declarations belong 
 
 ## Formalization Notes
 
-**Lemma 3.1.** In the paper, the term *curvature function* implicitly includes ellipticity. Lean makes this convention explicit in [`CurvatureFunction.elliptic`](CapillaryCurvature/GeneralOperator.lean#L28-L29). The proof uses $F^{ii}\geq 0$ in a principal frame when passing from (3.6) to (3.7) and when applying the Cauchy–Schwarz inequality. For positive principal radii, both [the quotient](CapillaryCurvature/Linearized.lean) $\sigma_n/\sigma_{n-k}$ in Theorem 1.1 and [the elementary symmetric function](CapillaryCurvature/Radii.lean) $\sigma_k$ in Theorem 3.3 satisfy this condition.
-
-The proof uses the auxiliary function (3.1) and the spherical derivatives in (3.5)–(3.8). In the last estimate, [completion of the square and compactness](CapillaryCurvature/Absorption.lean) replace the choice of a small $\varepsilon$.
-
-**Theorem 1.1.** The [proof guide](PROOFS.md) describes the estimates, regularity, uniqueness at the spherical cap and degree argument used on page 5. Lean proves the instances needed here. In particular, the theorem has no assumptions about a priori estimates, solvability of an auxiliary problem or the degree.
+**Lemma 3.1, estimate (3.3).** The term *curvature function* implicitly includes ellipticity.
 
 ## Build and Verification
 
