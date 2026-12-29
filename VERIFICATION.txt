@@ -8,8 +8,6 @@ All commands completed with exit code 0. The build used a local dependency
 cache. All dependency checkouts matched the revisions in lake-manifest.json.
 
 $ lake build
-✔ [15667/15671] Built CapillaryCurvature.Spherical (11s)
-✔ [15669/15671] Built CapillaryCurvature (1.6s)
 Build completed successfully (15671 jobs).
 
 $ lake env lean Verify.lean
