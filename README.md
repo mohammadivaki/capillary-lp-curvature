@@ -4,7 +4,7 @@
 
 Lean 4 (`v4.37.0`) formalization of *Capillary L<sub>p</sub>-curvature problem* by Yingxiang Hu and Mohammad N. Ivaki.
 
-[Architecture](#architecture) · [Source Correspondence](#source-correspondence) · [Formalization Notes](#formalization-notes) · [Build and Verification](#build-and-verification)
+[Architecture](#architecture) · [Source Correspondence](#source-correspondence) · [Build and Verification](#build-and-verification)
 
 ## Source & Attribution
 
@@ -46,10 +46,6 @@ The declarations below belong to the namespace `CapillaryCurvature`.
 - Proof of Theorem 1.1 · [Uniqueness at the initial cap](CapillaryCurvature/Model.lean#L18) and [invertibility of the linearization](CapillaryCurvature/StartIso.lean#L75) give a [nonzero initial degree](CapillaryCurvature/Degree.lean#L63). The [continuation argument](CapillaryCurvature/Continuation.lean#L26) yields a solution at the other endpoint.
 
 </details>
-
-## Formalization Notes
-
-**Lemma 3.1, estimate (3.3).** The term *curvature function* implicitly includes ellipticity.
 
 ## Build and Verification
 
