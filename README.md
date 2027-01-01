@@ -41,7 +41,7 @@ The declarations below belong to the namespace `CapillaryCurvature`.
 <summary>§3 · Gradient estimates, support bounds and the proof of Theorem 1.1</summary>
 
 - **Lemma 3.1** · [`lemma_3_1_cap`](CapillaryCurvature/Spherical.lean#L86) and [`lemma_3_1_general`](CapillaryCurvature/General.lean#L16) prove the weighted gradient estimate for homogeneous elliptic curvature functions. [`lemma_3_1_uniform`](CapillaryCurvature/MainLemma.lean#L71) proves the uniform estimate and [`lemma_3_1`](CapillaryCurvature/MainLemma.lean#L96) specializes it to the curvature quotient.
-- **Lemma 3.2** · [`lemma_3_2_all_angles`](CapillaryCurvature/WideBase.lean#L54) proves the comparison on the base for $0<\theta<\pi$. [`lemma_3_2`](CapillaryCurvature/Base.lean#L85) yields its acute-angle form.
+- **Lemma 3.2** · [`lemma_3_2_all_angles`](CapillaryCurvature/WideBase.lean#L54) proves the comparison on the base for $0\lt \theta\lt \pi$. [`lemma_3_2`](CapillaryCurvature/Base.lean#L85) yields its acute-angle form.
 - **Theorem 3.3** · [`theorem_3_3_cap`](CapillaryCurvature/Spherical.lean#L101) and [`theorem_3_3`](CapillaryCurvature/Theorem33.lean#L14) yield the two-sided bounds for (3.9) on the spherical cap and in the affine chart.
 - **Proof of Theorem 1.1** · [Uniqueness at the initial cap](CapillaryCurvature/Model.lean#L18) and [invertibility of the linearization](CapillaryCurvature/StartIso.lean#L75) imply that the [initial degree is nonzero](CapillaryCurvature/Degree.lean#L63). The [continuation argument](CapillaryCurvature/Continuation.lean#L26) yields a solution at the other endpoint.
 
